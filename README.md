@@ -1,2 +1,20 @@
-# English-words-dictionary
-This is a dictionary which store million of English Words and have abilities to search the word from dictionary very easily. This is also based upon OOP and Data Structure Concept. I use Python as a programming Language to do this.
+# English Words Dictionary (Trie)
+
+Data structures project in Python.
+
+## What it does
+Stores English words in a trie (prefix tree) so they can be looked up quickly. As you type, it suggests words that start with the same letters, in a simple Tkinter desktop interface.
+
+## Features
+- Insert words one by one or load them from a file
+- Search for exact words
+- Prefix-based word suggestions
+
+## Tech stack
+Python, trie data structure, Tkinter
+
+## Files
+`real dsa project.txt` holds the Python source. Save it as a `.py` file and run it with Python 3.
+
+## My role
+Core developer: I designed and built this project.
